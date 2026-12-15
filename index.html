@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>CA Final Concept Builder</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#f4f1ea;font-family:Georgia,serif;color:#1d1d1b}
+form{background:#fff;padding:32px 28px;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.08);width:min(340px,86vw)}
+h1{font-size:22px;margin:0 0 6px}p{margin:0 0 18px;font:14px system-ui,sans-serif;color:#555}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #bbb;border-radius:6px}
+button{margin-top:12px;width:100%;padding:12px;font-size:16px;border:0;border-radius:6px;background:#1f4e79;color:#fff;cursor:pointer}
+button:disabled{opacity:.6}#msg{min-height:20px;margin-top:10px;font:14px system-ui,sans-serif;color:#b00020}
+</style></head><body>
+<form id="f"><h1>CA Final Concept Builder</h1><p>Enter your password to open the study pages.</p>
+<input id="pw" type="password" autocomplete="current-password" autofocus aria-label="Password">
+<button id="go" type="submit">Open</button><div id="msg" role="alert"></div></form>
+<script>
+(function(){
+var SALT="lvKwpslGIgdg+jTqIPN6wQ==",IV="aEZe8mW9Cd17cOrC",DATA="iz3pSwKuhUVWdwsDRjOxZbhwN/i/Qwr8fleC7BDgy365AuH+OHsXurvBH1c/ZAsIzkOD00NIkkm7HNZemsbDfeeVrODfQYiwWZJQYSDTAFLkhGhGSsvre2BUgKdpHj83yyKm3RhfoKX7/QeD3+8GAa7LqBM8lL756YU99gUajO+kwsh2lM+gjgVhoYsHe2wiQ26/ysquwhCBWUgb1fTkqa/imkztOaavr1lDewsWpnWuhfPyDd4BVutwG3KL+R9b42iXyiSgOnHI/zFDywcl0l3FzCn36zFlsl/JnPiLQC9SpPOpjZJXK+mqhas0bPFnmRuM+InpoOjBmw4O9AOUAv14lbPdNjGOAOCN2btLDkfuTobVbvuk6Ml5KclWFHa5LJKv0rY7XQjL0J2RRN8MpbRUf2eaHGPgu/2/NNik7cgnmXnZkgyzuMEsWJrZSSTeJOGRbgnBtJfIQ+jjrFAj3iGKGdTGDgIid7aftL4zTAH9LPyXqghbsOW3W7gCWnqZtuui8lIydguZYWVyRujqaDSLZegCCEvTWUjP5+E9ZthHKF3kzdpyl6US3c2TvGD6XjUGAjHTD6I7q3hnmfEiXfK35ED0gsgLExpx95C/u44qIMnq6Y7zxK1DcJvx+RBGnA8sm/ZrQ08xONyzJn+47kDzTwmQ+g9P1eyCPk5KW/5kgusQb8KL2XjgNDhtPw5aPVEMTAE37vA/H7CLlljp6qFgIIJPKyNPoQxcagysm5sdrN5nGvEpqwLJoLVOQFJVcJj9F1el8ySSUhwf9kXDsAyBK3eN5MeQHlsUSui2eeWGexBJq2tVY72WQhGr+lC4XtN+A8bHM/fg/AkSPQOcvzmuMTG7TSwjI0jYEAGa4oI5Z9xJOXBTeKtV1X5o9zLjPBbK110gc4pPfaQuhHRSZKWHD7l+/cMBwPuT42aFT1sBj+NFlFZANYhv1ZrS1/lqzwNXIJIvcWEc9fXABSvHQi8K908u2+YELr6amY7zYwzv4DJ0h0K/64OfJ6tWJwnA2ZUnc/u91/4vG5e75eHlBI03OjoZHs4YQswQ4eNjjlI4WcbnWsZfBdxUqF9zLOLUMj5NtZTJ8Dhsg4ztNuyyfAh4PBXIYg41x63R4G/Qljxz9Juio1Taih0asYy3EUbYxN3nmQ2TiFmfqxyIyHyIGSZODHxqh9wvJW+oeAzTqJ+nnVNbI0ZoYYCKRGlSiMQUj9HTV6zuRTjas0VZGjDcOmuFFfgN0fFj1c8k7rNsjxGs7hiG26E4+EyBEs87uUOeeiSC6/Ulgn6WvIC8F9Pi/zexnDNL/DZN72YOm684/Z8H6plgK31fGlvjNIsHM9OAikDzHHyVv2F9lZ2eWoPfGkR/64UJHzN0Wqmey4LQqAXpxxxtXHv3Hq0ctjIexH0pe14vtmBhUDdchb2y3a5DNKgz6JCzQRzC5mtALrJtpOCRzO74KeD06F5YWmCEbwyAOubbeR71MsWXTo5qmFIZ9dxWye8xQ9nczWYqgL5tse0A/3nsSP+tk/2GbAN7nrZvOQrm/j9ff+z/viJmIUn7KHBI3KqJttm/Pd2aM3P7HEOB3C5gtJ6IuhPJM12g/5yW7vqqqcr+IPP/n294X/If0ylr6ze7fdLrL7h4ZKIrcNmDB+lbM5Iw5d2od1ASJY4AvMzZAgmfbTLN8WPrG4Naovx8BuPaj5AVqShLxGt4pCOi/OwEacJMM5FATSMFJSdCsNnfWAsm3S7gOMLRqkr1f8Z/GZKuA68UaV7OM6ANJDE=",ITER=600000,KEY_NAME="cb_site_key";
+function b64(s){var b=atob(s),u=new Uint8Array(b.length);for(var i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u;}
+function hex(u){return Array.prototype.map.call(u,function(x){return("0"+x.toString(16)).slice(-2)}).join("")}
+function unhex(h){var u=new Uint8Array(h.length/2);for(var i=0;i<u.length;i++)u[i]=parseInt(h.substr(i*2,2),16);return u;}
+var msg=document.getElementById("msg"),btn=document.getElementById("go");
+function open(raw){
+  return crypto.subtle.importKey("raw",raw,"AES-GCM",false,["decrypt"]).then(function(k){
+    return crypto.subtle.decrypt({name:"AES-GCM",iv:b64(IV)},k,b64(DATA));
+  }).then(function(gz){
+    var s=new Blob([gz]).stream().pipeThrough(new DecompressionStream("gzip"));
+    return new Response(s).text();
+  }).then(function(html){document.open();document.write(html);document.close();});
+}
+function derive(pw){
+  return crypto.subtle.importKey("raw",new TextEncoder().encode(pw),"PBKDF2",false,["deriveBits"]).then(function(k){
+    return crypto.subtle.deriveBits({name:"PBKDF2",salt:b64(SALT),iterations:ITER,hash:"SHA-256"},k,256);
+  }).then(function(bits){return new Uint8Array(bits);});
+}
+if(!window.crypto||!crypto.subtle||typeof DecompressionStream==="undefined"){msg.textContent="This browser is too old to open these pages. Please update it.";btn.disabled=true;return;}
+var saved=null;try{saved=localStorage.getItem(KEY_NAME);}catch(e){}
+if(saved){msg.style.color="#555";msg.textContent="Opening…";open(unhex(saved)).catch(function(){try{localStorage.removeItem(KEY_NAME);}catch(e){}msg.style.color="";msg.textContent="";});}
+document.getElementById("f").addEventListener("submit",function(ev){
+  ev.preventDefault();var pw=document.getElementById("pw").value;if(!pw)return;
+  btn.disabled=true;msg.style.color="#555";msg.textContent="Opening…";
+  var raw;derive(pw).then(function(r){raw=r;return open(r);}).then(function(){
+    try{localStorage.setItem(KEY_NAME,hex(raw));}catch(e){}
+  }).catch(function(){btn.disabled=false;msg.style.color="";msg.textContent="Wrong password. Please try again.";});
+});
+})();
+</script></body></html>
